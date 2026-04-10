@@ -1,0 +1,100 @@
+{
+  "season": "2026",
+  "poolName": "Splash Sports Golf Pool",
+  "totalParticipants": 279,
+  "standings": {
+    "percentile": 10,
+    "description": "Bottom 10th percentile — high upside picks required"
+  },
+  "protectedPlayers": [
+    { "name": "Scottie Scheffler", "reason": "Reserve for majors only" }
+  ],
+  "burnedPlayers": [
+    {
+      "id": "burned-1",
+      "name": "Collin Morikawa",
+      "week": 1,
+      "tournamentName": "Unknown",
+      "burnedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "burned-2",
+      "name": "Justin Thomas",
+      "week": 2,
+      "tournamentName": "Unknown",
+      "burnedAt": "2026-01-08T00:00:00.000Z"
+    },
+    {
+      "id": "burned-3",
+      "name": "Rory McIlroy",
+      "week": 3,
+      "tournamentName": "Unknown",
+      "burnedAt": "2026-01-15T00:00:00.000Z"
+    },
+    {
+      "id": "burned-4",
+      "name": "Rasmus Højgaard",
+      "week": 4,
+      "tournamentName": "Unknown",
+      "burnedAt": "2026-01-22T00:00:00.000Z"
+    },
+    {
+      "id": "burned-5",
+      "name": "Sepp Straka",
+      "week": 5,
+      "tournamentName": "Unknown",
+      "burnedAt": "2026-01-29T00:00:00.000Z"
+    }
+  ],
+  "picks": [],
+  "tournaments": [
+    {
+      "id": "masters-2026",
+      "name": "The Masters",
+      "course": "Augusta National Golf Club",
+      "startDate": "2026-04-09",
+      "isMajor": true,
+      "status": "active",
+      "currentPick": null,
+      "field": [
+        { "name": "Scottie Scheffler", "odds": "+510", "worldRanking": 1, "availability": null, "r1Score": -2 },
+        { "name": "Jon Rahm", "odds": "+950", "worldRanking": 3, "availability": null, "r1Score": null },
+        { "name": "Rory McIlroy", "odds": "+1000", "worldRanking": 2, "availability": null, "r1Score": -5 },
+        { "name": "Bryson DeChambeau", "odds": "+1100", "worldRanking": 24, "availability": null, "r1Score": 4 },
+        { "name": "Ludvig Åberg", "odds": "+1800", "worldRanking": 17, "availability": null, "r1Score": 2 },
+        { "name": "Xander Schauffele", "odds": "+1500", "worldRanking": 10, "availability": null, "r1Score": -2 },
+        { "name": "Cameron Young", "odds": "+2400", "worldRanking": 20, "availability": null, "r1Score": null },
+        { "name": "Tommy Fleetwood", "odds": "+2300", "worldRanking": 14, "availability": null, "r1Score": -1 },
+        { "name": "Matt Fitzpatrick", "odds": "+2600", "worldRanking": 18, "availability": null, "r1Score": null },
+        { "name": "Collin Morikawa", "odds": "+3100", "worldRanking": 7, "availability": null, "r1Score": null },
+        { "name": "Robert MacIntyre", "odds": "+4000", "worldRanking": 22, "availability": null, "r1Score": null },
+        { "name": "Justin Rose", "odds": "+3600", "worldRanking": 45, "availability": null, "r1Score": -2 },
+        { "name": "Jordan Spieth", "odds": "+3800", "worldRanking": 61, "availability": null, "r1Score": null },
+        { "name": "Brooks Koepka", "odds": "+3800", "worldRanking": 169, "availability": null, "r1Score": null },
+        { "name": "Sam Burns", "odds": "+10000", "worldRanking": 35, "availability": null, "r1Score": -5 },
+        { "name": "Jason Day", "odds": "+3000", "worldRanking": 42, "availability": null, "r1Score": -3 },
+        { "name": "Patrick Reed", "odds": "+5000", "worldRanking": 80, "availability": null, "r1Score": -3 },
+        { "name": "Shane Lowry", "odds": "+4000", "worldRanking": 28, "availability": null, "r1Score": -2 },
+        { "name": "Kurt Kitayama", "odds": "+6000", "worldRanking": 50, "availability": null, "r1Score": -3 },
+        { "name": "Patrick Cantlay", "odds": "+6000", "worldRanking": 19, "availability": null, "r1Score": null },
+        { "name": "Hideki Matsuyama", "odds": "+5000", "worldRanking": 15, "availability": null, "r1Score": null },
+        { "name": "Min Woo Lee", "odds": "+5400", "worldRanking": 30, "availability": null, "r1Score": null },
+        { "name": "Nicolai Højgaard", "odds": "+7400", "worldRanking": 25, "availability": null, "r1Score": null },
+        { "name": "Jacob Bridgeman", "odds": "+8400", "worldRanking": 55, "availability": null, "r1Score": -1 },
+        { "name": "Cameron Smith", "odds": "+12500", "worldRanking": 38, "availability": null, "r1Score": null },
+        { "name": "Sungjae Im", "odds": "+12500", "worldRanking": 33, "availability": null, "r1Score": null },
+        { "name": "Justin Thomas", "odds": "+8000", "worldRanking": 60, "availability": null, "r1Score": null },
+        { "name": "Tony Finau", "odds": "+8000", "worldRanking": 52, "availability": null, "r1Score": null },
+        { "name": "Will Zalatoris", "odds": "+8000", "worldRanking": 48, "availability": null, "r1Score": null },
+        { "name": "Si Woo Kim", "odds": "+8000", "worldRanking": 40, "availability": null, "r1Score": null },
+        { "name": "Sepp Straka", "odds": "+15000", "worldRanking": 65, "availability": null, "r1Score": null },
+        { "name": "Rasmus Højgaard", "odds": "+15000", "worldRanking": 70, "availability": null, "r1Score": null },
+        { "name": "Aaron Rai", "odds": "+15000", "worldRanking": 75, "availability": null, "r1Score": -1 },
+        { "name": "Nick Taylor", "odds": "+15000", "worldRanking": 80, "availability": null, "r1Score": -1 },
+        { "name": "Haotong Li", "odds": "+15000", "worldRanking": 90, "availability": null, "r1Score": -1 },
+        { "name": "Adam Scott", "odds": "+20000", "worldRanking": 100, "availability": null, "r1Score": null },
+        { "name": "Brian Campbell", "odds": "+25000", "worldRanking": null, "availability": null, "r1Score": -1 }
+      ]
+    }
+  ]
+}
